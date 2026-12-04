@@ -1,0 +1,165 @@
+{
+ "categories": [
+  {
+   "key": "kalam",
+   "label": "السبت الكلامي",
+   "title": "السبت الكلامي",
+   "when": "كل سبت",
+   "about": "رحلة في الفلسفة وعلم الكلام، من أسئلة الوجود والمعرفة إلى حجج المتكلمين والفلاسفة.",
+   "motto": "كل سبت، نقرأ فكرة، ونفتح سؤالاً.",
+   "order": "asc"
+  },
+  {
+   "key": "tarikh",
+   "label": "التاريخ",
+   "title": "الطريق إلى الأندلس",
+   "sub": "من المشرق إلى أبواب أوروبا",
+   "when": "بودكاست كل جمعة",
+   "about": "سرد تاريخي وتحليل للمصادر والمعارك والتحولات التي غيّرت العالم.",
+   "extra": {
+    "label": "استمع على سبوتيفاي",
+    "url": "https://open.spotify.com/show/033PqZm9thFz59l8vejOBj"
+   },
+   "count": "andalus",
+   "link": "andalus",
+   "order": "asc"
+  },
+  {
+   "key": "falsafa",
+   "label": "الفلسفة والأدب",
+   "title": "الفلسفة والأدب",
+   "about": "قراءات في دوستويفسكي وكامو وسارتر وغيرها من الأعمال التي تطرح أسئلة الإنسان والحرية والمعنى.",
+   "when": "كل اثنين",
+   "order": "desc"
+  },
+  {
+   "key": "rudud",
+   "label": "النقاشات والردود",
+   "title": "النقاشات والردود النقدية",
+   "about": "تحليل للحجج والمغالطات والفرضيات الكامنة وراء النقاشات الفكرية المعاصرة.",
+   "order": "desc"
+  }
+ ],
+ "playlists": [
+  {
+   "key": "sabt",
+   "id": "PLBO_uWHJLfRY",
+   "name": "السبت الكلامي",
+   "cat": "kalam",
+   "order": "asc"
+  },
+  {
+   "key": "andalus",
+   "id": "PLWTVFFvKdg6g",
+   "name": "الطريق إلى الأندلس",
+   "cat": "tarikh",
+   "order": "asc"
+  },
+  {
+   "key": "akhlaq",
+   "id": "PLUaKk83Uqybw",
+   "name": "مختبر الأخلاق",
+   "cat": "falsafa",
+   "order": "asc"
+  },
+  {
+   "key": "siyasa",
+   "id": "PLFyO3jTMk0WM",
+   "name": "الفلسفة والسياسة",
+   "cat": "falsafa",
+   "order": "desc"
+  },
+  {
+   "key": "mudhakkirat",
+   "id": "PLodIMbJ6PtYPaYT5a5bW77u_La5Y0s9cu",
+   "name": "مذكرات من العالم السفلي",
+   "cat": "falsafa",
+   "order": "asc"
+  },
+  {
+   "key": "abtal",
+   "id": "PLO_IGxl3ZXhs",
+   "name": "أبطال وآلهة ووحوش",
+   "cat": "falsafa",
+   "order": "desc"
+  },
+  {
+   "key": "wara",
+   "id": "PLWj8RDPw6hcA",
+   "name": "ما وراء الكلام",
+   "cat": "rudud",
+   "order": "desc"
+  },
+  {
+   "key": "mulhid",
+   "id": "PLU0yUd7V9ENs",
+   "name": "حوار مع صديقي الملحد",
+   "cat": "rudud",
+   "order": "asc"
+  },
+  {
+   "key": "shadharat",
+   "id": "PLodIMbJ6PtYM6_0F7ALW_NC4TG3Poztjc",
+   "name": "",
+   "cat": "falsafa",
+   "order": "desc"
+  },
+  {
+   "key": "history",
+   "id": "PLodIMbJ6PtYOHpRiG7lgW6bIP3dBV6xQS",
+   "name": "",
+   "cat": "tarikh",
+   "order": "desc"
+  },
+  {
+   "key": "psy",
+   "id": "PLodIMbJ6PtYOdloLBVSdl2KvYi6pOrg8d",
+   "name": "",
+   "cat": "falsafa",
+   "order": "desc"
+  },
+  {
+   "key": "physics",
+   "id": "PLodIMbJ6PtYNm7t05v0b-kVOxfOWnfTLc",
+   "name": "",
+   "cat": "falsafa",
+   "order": "desc"
+  }
+ ],
+ "priority": [
+  "kalam",
+  "tarikh",
+  "rudud",
+  "falsafa"
+ ],
+ "rules": [
+  [
+   "kalam",
+   [
+    "السبت الكلامي"
+   ]
+  ],
+  [
+   "tarikh",
+   [
+    "اليرموك",
+    "القادسية",
+    "معركة",
+    "كسرى"
+   ]
+  ],
+  [
+   "rudud",
+   [
+    "ردّ على",
+    "رد على",
+    "الرد على"
+   ]
+  ]
+ ],
+ "default": "falsafa",
+ "min_seconds": 60,
+ "hide": [
+  "lGFoY7ZjNlU"
+ ]
+}
